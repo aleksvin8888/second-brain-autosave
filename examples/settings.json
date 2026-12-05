@@ -1,0 +1,38 @@
+{
+  "env": {
+    "SB_VAULT_DIR": "~/second-brain",
+    "SB_CLAUDE_BIN": "~/.local/bin/claude",
+    "SB_POWER_BIN": "~/.local/bin/power"
+  },
+  "hooks": {
+    "SessionStart": [
+      {
+        "hooks": [
+          { "type": "command", "command": "/path/to/second-brain-autosave/bin/sb-autosave hook", "timeout": 5 }
+        ]
+      }
+    ],
+    "Notification": [
+      {
+        "matcher": "idle_prompt",
+        "hooks": [
+          { "type": "command", "command": "/path/to/second-brain-autosave/bin/sb-autosave hook", "timeout": 5 }
+        ]
+      }
+    ],
+    "PreCompact": [
+      {
+        "hooks": [
+          { "type": "command", "command": "/path/to/second-brain-autosave/bin/sb-autosave hook", "timeout": 5 }
+        ]
+      }
+    ],
+    "SessionEnd": [
+      {
+        "hooks": [
+          { "type": "command", "command": "/path/to/second-brain-autosave/bin/sb-autosave hook", "timeout": 5 }
+        ]
+      }
+    ]
+  }
+}

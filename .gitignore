@@ -1,0 +1,26 @@
+# Python
+__pycache__/
+*.pyc
+
+# IDE
+.idea/
+.vscode/
+.fleet/
+.zed/
+.vs/
+*.code-workspace
+*.sublime-project
+*.sublime-workspace
+.project
+.pydevproject
+.settings/
+*.swp
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Local working notes (not published)
+docs/
+.superpowers/
