@@ -1,4 +1,8 @@
-# sb-autosave
+# Second Brain Autosave — persistent memory for Claude Code
+
+Claude Code forgets everything between sessions. `sb-autosave` fixes that:
+every session is saved to a local Markdown knowledge base, and the next session
+starts with a list of recent work, so Claude can find past decisions, fixes and settings.
 
 Automatic, verbatim saving of every Claude Code session into a local
 [P.O.W.E.R. Framework](https://github.com/weby-homelab/power-framework) "second brain" vault.
